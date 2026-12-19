@@ -62,7 +62,9 @@ between. No attack techniques were run in this window.
 | System | 187 |
 | PowerShell | 72 |
 
-![Baseline dashboard](assets/baseline-dashboard-2026-12-17.png)
+![Baseline dashboard]
+<img width="2026" height="1118" alt="baseline-dashboard-2026-12-17" src="https://github.com/user-attachments/assets/a6be6817-a8c2-493b-b029-35cef4e284eb" />
+
 
 Every detection below was run against this window; the matches are listed as baseline matches.
 
