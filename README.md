@@ -1,6 +1,6 @@
 # Splunk Attack Detection Lab
 
-Status: complete (20 December 2026)
+
 
 This is a home SOC lab I built to practise detection engineering. A Windows 11 VM runs Sysmon, PowerShell
 script-block logging and Windows audit policy, and sends its logs to Splunk Enterprise. I ran five MITRE
@@ -11,7 +11,7 @@ Full write-up: [Incident report](docs/incident-report.md)
 
 ![Attack dashboard](docs/evidence/attack-dashboard.png)
 
-*Grand Dash, last 7 days. Its Detection Overview counts both baseline and attack data, so DET-002 shows 12:
+*Dashboard; Its Detection Overview counts both baseline and attack data, so DET-002 shows 12:
 5 baseline false positives plus 7 matches from the attack data (1 true positive and 6 more Edge false
 positives).*
 
